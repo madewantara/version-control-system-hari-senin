@@ -72,3 +72,11 @@ contributors:
     favorite_language: "JavaScript"
     joined_date: "2026-12-20"
     bio: "Learn About Full Stack Developer Git and modern web development with an AI"
+
+  - name: "Gilar Hafizh Indarto"
+    github: "gilar-dev"
+    role: "Student"
+    batch: "22"
+    skills: ["HTML", "CSS", "JavaScript", "Python", "PHP"]
+    joined_date: "2026-12-20"
+    bio: "Still learning about Full-Stack Developer and modern web development with AI as agent"
