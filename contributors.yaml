@@ -53,3 +53,12 @@ contributors:
   skills: ["programming", "problem solving", "teamwork", "communication", "adaptability", "critical thinking", "time management", "leadership"]
   favorite_language: "JavaScript" # or your preferred language
   joined_date: "2026-09-01" # Today's date
+
+  # Add your entry here:
+-  name: "Herwinda Rosyid"
+    github: "github.com/herwinrosyid"
+    role: "Student"
+    batch: "22" 
+    skills: ["skill1", "skill2", "skill3"]
+    favorite_language: "Bahasa Java" 
+    joined_date: "2026-12-20" 
