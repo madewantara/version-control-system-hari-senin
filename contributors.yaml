@@ -53,3 +53,12 @@ contributors:
   skills: ["programming", "problem solving", "teamwork", "communication", "adaptability", "critical thinking", "time management", "leadership"]
   favorite_language: "JavaScript" # or your preferred language
   joined_date: "2026-09-01" # Today's date
+
+  # Add your entry following the existing format
+- name: "Joko Adi Putra"
+  github: "jokoadiputra10-prog"
+  role: "Student"
+  batch: "22" # Your batch number
+  skills: ["electrical","programmer"]
+  favorite_language: "JavaScript" # or your preferred language
+  joined_date: "2026-09-01" # Today's date
