@@ -53,15 +53,6 @@ contributors:
     skills: ["programming", "problem solving", "teamwork", "communication", "adaptability", "critical thinking", "time management", "leadership"]
     favorite_language: "JavaScript" # or your preferred language
     joined_date: "2026-09-01" # Today's date
-
-# Add your entry following the existing format
-  - name: "Vincent Colin Tionando"
-    github: "vincent-colin-tionando"
-    role: "Student"
-    batch: "22" # Your batch number
-    skills: ["SQL", "badminton"]
-    favorite_language: "Python" # or your preferred language
-    joined_date: "2026-12-20" # Today's date
   
 
   - name: "Andika Wahyu Saputra"
@@ -72,3 +63,13 @@ contributors:
     favorite_language: "JavaScript"
     joined_date: "2026-12-20"
     bio: "Learn About Full Stack Developer Git and modern web development with an AI"
+
+
+# Add your entry following the existing format
+  - name: "kiki"
+    github: "striadzikri"
+    role: "Student"
+    batch: "22" # Your batch number
+    skills: ["Sql", "Figma", "Html"]
+    favorite_language: "JavaScript" # or your preferred language
+    joined_date: "2026-12-20" # Today's date
