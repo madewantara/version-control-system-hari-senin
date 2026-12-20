@@ -28,7 +28,7 @@ contributors:
 # 7. Create a Pull Request
 
 # Add your entry here:
--  name: "Atha Ezrafi"
+  - name: "Atha Ezrafi"
     github: "github.com/athaezrafi"
     role: "Student"
     batch: "19" 
@@ -37,28 +37,38 @@ contributors:
     joined_date: "2026-12-20" 
 
 # Add your entry following the existing format
-- name: "NovelCandra"
-  github: "novalCandra"
-  role: "Student"
-  batch: "18" # Your batch number
-  skills: ["html", "css", "javascript"]
-  favorite_language: "JavaScript" # or your preferred language
-  joined_date: "2025-12-20" # Today's date
+  - name: "NovelCandra"
+    github: "novalCandra"
+    role: "Student"
+    batch: "18" # Your batch number
+    skills: ["html", "css", "javascript"]
+    favorite_language: "JavaScript" # or your preferred language
+    joined_date: "2025-12-20" # Today's date
 
 # Add your entry following the existing format
-- name: "Nur Mujahidin Achmad Akbar"
-  github: "nmujahidin-aa"
-  role: "Student"
-  batch: "21" # Your batch number
-  skills: ["programming", "problem solving", "teamwork", "communication", "adaptability", "critical thinking", "time management", "leadership"]
-  favorite_language: "JavaScript" # or your preferred language
-  joined_date: "2026-09-01" # Today's date
+  - name: "Nur Mujahidin Achmad Akbar"
+    github: "nmujahidin-aa"
+    role: "Student"
+    batch: "21" # Your batch number
+    skills: ["programming", "problem solving", "teamwork", "communication", "adaptability", "critical thinking", "time management", "leadership"]
+    favorite_language: "JavaScript" # or your preferred language
+    joined_date: "2026-09-01" # Today's date
 
 # Add your entry following the existing format
-- name: "Vincent Colin Tionando"
-  github: "vincent-colin-tionando"
-  role: "Student"
-  batch: "22" # Your batch number
-  skills: ["SQL", "badminton"]
-  favorite_language: "Python" # or your preferred language
-  joined_date: "2026-12-20" # Today's date
+  - name: "Vincent Colin Tionando"
+    github: "vincent-colin-tionando"
+    role: "Student"
+    batch: "22" # Your batch number
+    skills: ["SQL", "badminton"]
+    favorite_language: "Python" # or your preferred language
+    joined_date: "2026-12-20" # Today's date
+  
+
+  - name: "Andika Wahyu Saputra"
+    github: "andika1720"
+    role: "Student"
+    batch: "22"
+    skills: ["UI/UX", "Kotlin", "Figma", "Git", "Full Stack Development"]
+    favorite_language: "JavaScript"
+    joined_date: "2026-12-20"
+    bio: "Learn About Full Stack Developer Git and modern web development with an AI"
