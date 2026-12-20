@@ -55,6 +55,23 @@ contributors:
     joined_date: "2026-09-01" # Today's date
 
 # Add your entry following the existing format
+- name: "Nur Mujahidin Achmad Akbar"
+  github: "nmujahidin-aa"
+  role: "Student"
+  batch: "21" # Your batch number
+  skills: ["programming", "problem solving", "teamwork", "communication", "adaptability", "critical thinking", "time management", "leadership"]
+  favorite_language: "JavaScript" # or your preferred language
+  joined_date: "2026-09-01" # Today's date
+
+  # Add your entry following the existing format
+- name: "Putu Panji Wiratama"
+  github: "panjiwrtm"
+  role: "Student"
+  batch: "22" # Your batch number
+  skills: ["git", "writing"]
+  favorite_language: "JavaScript" # or your preferred language
+  joined_date: "2026-12-20" # Today's date
+=======
   - name: "Vincent Colin Tionando"
     github: "vincent-colin-tionando"
     role: "Student"
