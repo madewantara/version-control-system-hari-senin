@@ -28,6 +28,13 @@ contributors:
 # 7. Create a Pull Request
 
 # Add your entry here:
+-  name: "M Farhan Ramadhan"
+    github: "github.com/Frhan21"
+    role: "Part Timer"
+    batch: "24" 
+    skills: ["Frontend", "Backend", "Python", "Typescript", "Go", "Agile", "SDLC"]
+    favorite_language: "Typescript" 
+    joined_date: "2026-12-20"
   - name: "Atha Ezrafi"
     github: "github.com/athaezrafi"
     role: "Student"
