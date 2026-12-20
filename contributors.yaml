@@ -54,6 +54,7 @@ contributors:
   favorite_language: "JavaScript" # or your preferred language
   joined_date: "2026-09-01" # Today's date
 
+<<<<<<< HEAD
 # Add your entry following the existing format
 - name: "Vincent Colin Tionando"
   github: "vincent-colin-tionando"
@@ -61,4 +62,13 @@ contributors:
   batch: "22" # Your batch number
   skills: ["SQL", "badminton"]
   favorite_language: "Python" # or your preferred language
+=======
+  # Add your entry following the existing format
+- name: "Seruntiningrum"
+  github: "seruntiningrum-bot"
+  role: "Student"
+  batch: "22" # Your batch number
+  skills: ["html", "UI/UX", "GIS"]
+  favorite_language: "JavaScript" # or your preferred language
+>>>>>>> d3445f3 (Add Serunti to contributors list)
   joined_date: "2026-12-20" # Today's date
