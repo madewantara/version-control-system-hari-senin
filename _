@@ -1,0 +1,18 @@
+Add [MuhamadRaid] to contributors list
+
+# Conflicts:
+#	contributors.yaml
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# interactive rebase in progress; onto 28071d4
+# Last command done (1 command done):
+#    pick 730fc26 # Add [MuhamadRaid] to contributors list
+# No commands remaining.
+# You are currently rebasing branch 'branch-features-raid' on '28071d4'.
+#
+# Changes to be committed:
+#	modified:   contributors.yaml
+#	new file:   git hub
+#
