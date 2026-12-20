@@ -54,7 +54,6 @@ contributors:
   favorite_language: "JavaScript" # or your preferred language
   joined_date: "2026-09-01" # Today's date
 
-<<<<<<< HEAD
 # Add your entry following the existing format
 - name: "Vincent Colin Tionando"
   github: "vincent-colin-tionando"
@@ -63,7 +62,7 @@ contributors:
   skills: ["SQL", "badminton"]
   favorite_language: "Python" # or your preferred language
   joined_date: "2026-12-20" # Today's date
-=======
+
   # Add your entry following the existing format
   - name: "Gilar Hafizh Indarto"
     github: "gilar-dev"
@@ -72,4 +71,3 @@ contributors:
     skills: ["HTML", "CSS", "JavaScript", TypeScript, "PHP"]
     favorite_language: "JavaScript"
     joined_date: "2026-12-20"
->>>>>>> a40e1fc (Add Gilar Hafizh Indarto to contributors list)
