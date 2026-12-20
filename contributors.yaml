@@ -72,3 +72,30 @@ contributors:
     favorite_language: "JavaScript"
     joined_date: "2026-12-20"
     bio: "Learn About Full Stack Developer Git and modern web development with an AI"
+- name: "Vincent Colin Tionando"
+  github: "vincent-colin-tionando"
+  role: "Student"
+  batch: "22" # Your batch number
+  skills: ["SQL", "badminton"]
+  favorite_language: "Python" # or your preferred language
+  joined_date: "2026-12-20" # Today's date
+  
+  - name: "TRY HELVIANSYAH"
+    github: "TRY HELVIANSYAH"
+    role: "Manager"
+    batch: "22"
+    skills: ["PHP", "PHP LAGI", "DAN PHP"]
+    favorite_language: "PHP ADALAH KUNCI"
+    joined_date: "2026-01-01"
+    bio: "Full Stack Developer Hari Senin Official"
+  joined_date: "2026-09-01"
+
+# Add your entry following the existing format
+- name: "TRY HELVIANSYAH"
+  github: "TryHelviansyah"
+  role: "Manager"
+  batch: "22"
+  skills: ["PHP", "PHP LAGI", "DAN PHP"]
+  favorite_language: "PHP ADALAH KUNCI"
+  joined_date: "2026-12-20"
+  bio: "Full Stack Developer Hari Senin Official"
