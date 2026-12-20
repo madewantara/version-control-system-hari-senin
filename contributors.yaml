@@ -61,4 +61,12 @@ contributors:
   batch: "22" # Your batch number
   skills: ["SQL", "badminton"]
   favorite_language: "Python" # or your preferred language
+  
+  # Add your entry following the existing format
+- name: "Dimas Riswanda"
+  github: "DimasRiswanda"
+  role: "Student"
+  batch: "22" # Your batch number
+  skills: ["procrastination"]
+  favorite_language: "JavaScript" # or your preferred language
   joined_date: "2026-12-20" # Today's date
