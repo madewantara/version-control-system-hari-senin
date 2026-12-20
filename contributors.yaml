@@ -62,3 +62,12 @@ contributors:
   skills: ["SQL", "badminton"]
   favorite_language: "Python" # or your preferred language
   joined_date: "2026-12-20" # Today's date
+
+# Add your entry following the existing format
+- name: "Muhammad Dhiwaul Akbar"
+  github: "positivityDhiwss"
+  role: "Student"
+  batch: "22" # Your batch number
+  skills: ["C++", "Python", "competitive programming", "problem solving", "data structures and algorithms"]
+  favorite_language: "C++" # or your preferred language
+  joined_date: "2026-12-6" # Today's date
