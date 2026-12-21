@@ -72,3 +72,12 @@ contributors:
     favorite_language: "JavaScript"
     joined_date: "2026-12-20"
     bio: "Learn About Full Stack Developer Git and modern web development with an AI"
+
+    
+  - name: "Bianco Akbar Firdhaus"
+    github: "akbarfirdhaus"
+    role: "Student"
+    batch: "22" # Your batch number
+    skills: ["UI/UX", "Programming", "Git", "Full Stack Development"]
+    favorite_language: "JavaScript, Python, PHP" 
+    joined_date: "2026-12-22"
