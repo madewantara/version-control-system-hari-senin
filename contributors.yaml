@@ -72,3 +72,12 @@ contributors:
     favorite_language: "JavaScript"
     joined_date: "2026-12-20"
     bio: "Learn About Full Stack Developer Git and modern web development with an AI"
+
+# Add your entry following the existing format
+- name: "Gustrida Palimtufajri"
+  github: "Gustrida"
+  role: "Student"
+  batch: "22" # Your batch number
+  skills: ["HTML", "CSS", "JavaScript"]
+  favorite_language: "JavaScript" # or your preferred language
+  joined_date: "2026-12-20" # Today's date
