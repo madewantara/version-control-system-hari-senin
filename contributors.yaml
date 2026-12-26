@@ -72,3 +72,12 @@ contributors:
     favorite_language: "JavaScript"
     joined_date: "2026-12-20"
     bio: "Learn About Full Stack Developer Git and modern web development with an AI"
+
+# Add your entry following the existing format
+  - name: "Muhammad Michael Ibnu Suwandi"
+    github: "mikhaellibnu"
+    role: "Student"
+    batch: "22" # Your batch number
+    skills: ["figma", "metaads", "html"]
+    favorite_language: "JavaScript" # or your preferred language
+    joined_date: "2026-12-26" # Today's date
